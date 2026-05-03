@@ -4,8 +4,7 @@
 This project is a real-time location tracking system that allows authenticated users to share their live location on a map and see other users' movements in real-time. It is built to handle high throughput by leveraging Apache Kafka as the central event stream, decoupling real-time broadcasting from heavy persistence operations.
 
 ### Links
-- **YouTube Demo Video:** [INSERT YOUR YOUTUBE LINK HERE]
-- **Live Deployed Link:** [INSERT DEPLOYMENT LINK HERE OR REMOVE]
+- **YouTube Demo Video:** [https://youtu.be/nbZOqXKE4yk]
 
 ## Tech Stack
 - **Frontend:** HTML/CSS/Vanilla JS, Leaflet.js (for maps)
