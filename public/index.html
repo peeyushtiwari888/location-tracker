@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Real-Time Location Tracking</title>
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <!-- Auth Overlay -->
+  <div id="auth-overlay" class="overlay">
+    <div class="modal">
+      <h1>Location Tracker</h1>
+      <p>Log in with Google to share and view real-time locations.</p>
+      <a href="/auth/google" class="btn google-btn">Sign in with Google</a>
+    </div>
+  </div>
+
+  <!-- Main UI -->
+  <div id="app-container" style="display: none;">
+    <header>
+      <div class="user-info">
+        <img id="user-avatar" src="" alt="Avatar" style="display: none;">
+        <span id="user-name">Loading...</span>
+      </div>
+      <a href="/logout" class="btn logout-btn">Logout</a>
+    </header>
+    
+    <main>
+      <div id="map"></div>
+    </main>
+  </div>
+
+  <!-- Leaflet JS -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <!-- Socket.IO JS -->
+  <script src="/socket.io/socket.io.js"></script>
+  <!-- App Logic -->
+  <script src="/app.js"></script>
+</body>
+</html>
